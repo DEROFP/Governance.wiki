@@ -10,9 +10,9 @@ _We the people of the DERO Community, in order to form a more decentralized cons
 
 [WIP]
 
-# DERO Standard Proposals
+# Decentralized Standard Proposals
 
-DERO Standard Proposals (**DSPs**) provide the framework for advancing the Foundation's technological development. DSP-1 is displayed below as an example:
+Decentralized Standard Proposals (**DSPs**) provide the framework for advancing the Foundation's technological development. DSP-1 is displayed below as an example:
 
 | DSP | Title | Status | Type | Author | Created |
 | --- | --- | --- | --- | --- | --- |
