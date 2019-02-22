@@ -34,7 +34,11 @@ Only one feature improvement should be included in each DSP that is submitted. E
 
 ### DSP Requirements and Criteria
 
-DSPs must meet certain minimum criteria. It must be a clear and complete description of the proposed enhancement. The enhancement must represent a net improvement.
+DSPs must meet certain minimum criteria. It must be a clear and complete description of the proposed enhancement. The enhancement must represent a net improvement and above all else, must be aligned with the Foundation's Constitution.
+
+### DSP Workflow
+
+[WIP]
 
 # Work Vectors
 
