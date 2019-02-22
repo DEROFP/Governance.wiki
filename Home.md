@@ -12,21 +12,25 @@ _We the people of the DERO Community, in order to form a more decentralized cons
 
 # DERO Standard Proposals
 
-DERO Standard Proposals (**DSPs**) provide the framework for advancing the Foundation's technological development. DSP-1 is displayed below:
+DERO Standard Proposals (**DSPs**) provide the framework for advancing the Foundation's technological development. DSP-1 is displayed below as an example:
 
 | DSP | Title | Status | Type | Author | Created |
 | --- | --- | --- | --- | --- | --- |
-| 1 | DSP Purpose and Guidelines | Active | Core | Anon <anon@dero.io> | 2019-02-27 |
+| 1 | DSP Purpose and Guidelines | Active | Briefing | Anon <anon@dero.io> | 2019-02-27 |
 
 The purpose for DSPs is to provide improvements to existing work, add new features, or gather input from technical members of the community. DSPs also act as the official record for decisions regarding current and future projects.
 
-There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. Each DSP type will have a status indicator: **initiated**, **active**, **closed**, or **completed**.
+There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. All DSPs are separated between **internal** and **external** proposals.  Internal proposals are fulfilled by the core development team, while external DSPs are fulfilled by community developers.
 
+**Internal DSP Types**
 * **Core** — Improvements that may affect many current features, or may result in a hard fork.
+
+**External DSP Types**
 * **Interface** — API or RPC client interaction improvements.
 * **DAP** — Application-level improvements that may alter standards regarding smart contracts, DVM, supported languages or libraries. 
+* **Briefing** — Informational proposals that do not include work requests.
 
-Only one feature improvement should be included in each DSP that is submitted.
+Only one feature improvement should be included in each DSP that is submitted. Each DSP type will have a status indicator: **initiated**, **active**, **closed**, or **completed**.
 
 ### DSP Requirements and Criteria
 
