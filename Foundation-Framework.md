@@ -14,13 +14,13 @@ _We the people of the DERO Community, in order to form a more decentralized cons
 
 Decentralized Proposal Standard (**DPS**) provide the framework for advancing the Foundation's technological development. DPS-1 is displayed below as an example:
 
-| DPS | Title | Status | Type | Author | Created |
-| --- | --- | --- | --- | --- | --- |
-| 1 | DPS Purpose and Guidelines | Active | Briefing | Anon <anon@dero.io> | 2019-02-27 |
+| DPS | Title | Status | Type | Division | Author | Created |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | DPS Process and Guidelines | Active | Briefing | External | Anon <anon@dero.io> | 2019-02-27 |
 
-The purpose for DPS is to provide improvements to existing work, add new features, and gather input from technical members of the community. DPS also act as the official record for decisions regarding current and future projects.
+The purpose for DPS is to provide improvements to existing work, add new features, and gather input from technical members of the community. Proposals also act as the official record for decisions regarding current and future projects.
 
-There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. All DPS are separated between **internal** and **external** proposals.  Internal proposals are fulfilled by the core development team, while external DPS are fulfilled by community developers.
+There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. All proposals are separated between **internal** and **external** divisions.  Internal proposals are fulfilled by the core development team, while external proposals are fulfilled by community developers.
 
 **Internal DPS Types**
 * **Core** — Improvements that may affect many current features, or may result in a hard fork.
@@ -30,11 +30,11 @@ There are several types of proposals (listed below) that directly influence the 
 * **DAP** — Application-level improvements that may alter standards regarding smart contracts, DVM, supported languages or libraries. 
 * **Briefing** — Informational proposals that do not include work requests.
 
-Only one feature improvement should be included in each DPS that is submitted. Each DPS type will have a status indicator: **initiated**, **active**, **closed**, or **completed**.
+Only one enhancement should be included in each proposal that is submitted. Each DPS type will have a status indicator: **initiated**, **active**, **closed**, or **completed**.
 
 ### DPS Requirements and Criteria
 
-DPS must meet certain minimum criteria. It must be a clear and complete description of the proposed enhancement. The enhancement must represent a net improvement, and above all else, must be aligned with the Foundation's Constitution.
+Proposals must meet certain minimum criteria. It must be a clear and complete description of the proposed enhancement. The enhancement must represent a net improvement, and above all else, must be aligned with the Foundation's Constitution.
 
 ### DPS Lifecycle
 
