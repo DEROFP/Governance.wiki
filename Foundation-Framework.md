@@ -18,7 +18,7 @@ Decentralized Standard Proposals (**DSPs**) provide the framework for advancing 
 | --- | --- | --- | --- | --- | --- |
 | 1 | DSP Purpose and Guidelines | Active | Briefing | Anon <anon@dero.io> | 2019-02-27 |
 
-The purpose for DSPs is to provide improvements to existing work, add new features, or gather input from technical members of the community. DSPs also act as the official record for decisions regarding current and future projects.
+The purpose for DSPs is to provide improvements to existing work, add new features, and gather input from technical members of the community. DSPs also act as the official record for decisions regarding current and future projects.
 
 There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. All DSPs are separated between **internal** and **external** proposals.  Internal proposals are fulfilled by the core development team, while external DSPs are fulfilled by community developers.
 
