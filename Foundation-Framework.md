@@ -2,7 +2,7 @@
 
 > Privacy is necessary for an open society in the electronic age. — Eric Hughes
 
-The mission of the DERO Foundation is to integrate decentralized privacy systems and standards within the digital ecosystem by providing support for the advancement of the DERO platform, which will allow for the creation and deployment of private decentralized applications, payment systems and tools to help shape a more open global society.
+The mission of the DERO Foundation is to integrate decentralized privacy systems and standards within the digital ecosystem by providing support for the advancement of the DERO platform, which will allow for the creation and deployment of private decentralized applications, payment systems and tools to help shape a more open universal society.
 
 # Constitution
 
