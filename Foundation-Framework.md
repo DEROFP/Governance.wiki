@@ -12,7 +12,7 @@ _We the people of the DERO Community, in order to form a more decentralized cons
 
 # Decentralized Proposal Standard
 
-The Decentralized Proposal Standard (**DPS**) provides framework for advancing the Foundation's technological development. DPS-1 is displayed below as an example:
+The Decentralized Proposal Standard (**DPS**) provides framework for advancing the Foundation's technological development. The DPS-1 header is displayed below as an example:
 
 | DPS | Title | Status | Type | Division | Author | Created |
 | :---: | --- | --- | --- | --- | --- | --- |
