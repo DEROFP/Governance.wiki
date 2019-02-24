@@ -41,7 +41,7 @@ Each proposal will have a status indicator:
 * **Vote Failed** — The proposal did not receive enough votes.
 * **Development** — The proposal is under development.
 * **Active** — The proposal has been implemented.
-* **Superseded** — Another proposal has been implemented improved or replaced this proposal.
+* **Superseded** — Another proposal has been implemented that improved upon or replaced this proposal.
 
 ### DPS Requirements and Criteria
 
