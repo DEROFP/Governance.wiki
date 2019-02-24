@@ -30,7 +30,7 @@ There are several types of proposals (listed below) that directly influence the 
 * **DAP** — Application-level improvements that may alter standards regarding smart contracts, DVM, supported languages or libraries. 
 * **Briefing** — Informational proposals that do not include work requests.
 
-Only one enhancement should be included in each proposal that is submitted. Each DPS type will have a status indicator: **review**, **active**, **rejected**, **retired**, or **pending**.
+Only one enhancement should be included in each proposal that is submitted. Each proposal will have a status indicator: **pending**, **review**, **approved**, **rejected**, **retired**, or **active**.
 
 ### DPS Requirements and Criteria
 
