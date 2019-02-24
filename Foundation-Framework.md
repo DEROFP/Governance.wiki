@@ -16,7 +16,7 @@ The Decentralized Proposal Standard (**DPS**) provides framework for advancing t
 
 | DPS | Title | Status | Type | Division | Author | Created |
 | :---: | --- | --- | --- | --- | --- | --- |
-| 1 | DPS Process and Guidelines | Active | Briefing | External | Anon <anon@dero.io> | 2019-02-27 |
+| 1 | [DPS Process and Guidelines](https://github.com/DEROFP/Governance/wiki/DPS-1) | Active | Briefing | External | Anon <anon@dero.io> | 2019-02-27 |
 
 The purpose of implementing the DPS is to create a standard and platform for anyone to propose improvements to existing work, add new features, disseminate information, and gather input from technical members of the community. Proposals also act as the official record for decisions regarding current and future projects.
 
