@@ -28,7 +28,7 @@ Proposals must meet certain minimum criteria. Only one enhancement can be includ
 
 [WIP]
 
-Learn more about proposal standards by viewing DPS-1. 
+>Learn more about proposal standards by viewing [DPS-1](https://github.com/DEROFP/Governance/wiki/DPS-1). 
 
 # Work Vectors
 
