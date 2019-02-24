@@ -41,8 +41,7 @@ Each proposal will have a status indicator:
 * **Vote Failed** — The proposal did not receive enough votes.
 * **Development** — The proposal is under development.
 * **Active** — The proposal has been implemented.
-* **Audit** — The proposal is currently being audited.
-* **Revoked** — The proposal is no longer active.
+* **Superseded** — Another proposal has been implemented improved or replaced this proposal.
 
 ### DPS Requirements and Criteria
 
