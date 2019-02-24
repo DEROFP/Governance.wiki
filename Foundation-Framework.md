@@ -30,11 +30,21 @@ There are several types of proposals (listed below) that directly influence the 
 * **Application** — Application-level improvements that may alter standards regarding smart contracts, DVM, supported languages or libraries. 
 * **Briefing**    — Informational proposals that do not include work requests.
 
-Only one enhancement should be included in each proposal that is submitted. Each proposal will have a status indicator: **pending**, **review**, **approved**, **rejected**, **retired**, or **active**.
+Each proposal will have a status indicator: 
+
+* **Pending** — Waiting for review.
+* **Review** — The proposal is being reviewed by the core development team.
+* **Approved** — The proposal has passed the review and awaits community voting.
+* **Rejected** — The proposal either violated the Constitution, or did not represent a net improvement.
+* **Voting** — The community votes on the ratification of the proposal.
+* **Vote Succeeded** — The proposal is ratified and awaiting development.
+* **Vote Failed** — The proposal did not receive enough votes.
+* **Development** — The proposal is under development.
+* **Active** — The proposal has been implemented.
 
 ### DPS Requirements and Criteria
 
-Proposals must meet certain minimum criteria. It must be a clear and complete description of the proposed enhancement. The enhancement must represent a net improvement, and above all else, must be aligned with the Foundation's Constitution.
+Proposals must meet certain minimum criteria. Only one enhancement can be included in each proposal that is submitted and must contain a precise and complete description of the proposed enhancement. The enhancement must represent a net improvement, and above all else, must be aligned with the Foundation's Constitution.
 
 ### DPS Lifecycle
 
