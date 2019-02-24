@@ -2,7 +2,7 @@
 
 > Privacy is necessary for an open society in the electronic age. — Eric Hughes
 
-The mission of the DERO Foundation is to integrate decentralized privacy systems and standards within the digital ecosystem by providing support for the advancement of the DERO platform, which will allow for the creation and deployment of private decentralized applications, payment systems, and tools to help shape a more open universal society.
+The mission of the DERO Foundation is to integrate decentralized privacy systems and standards within the digital ecosystem by providing support for the advancement of the DERO platform, which will allow for the creation and deployment of private decentralized applications, payment systems, and tools to help shape a more open society.
 
 # Constitution
 
@@ -15,15 +15,15 @@ _We the people of the DERO Community, in order to form a more decentralized cons
 Decentralized Proposal Standard (**DPS**) provide the framework for advancing the Foundation's technological development. DPS-1 is displayed below as an example:
 
 | DPS | Title | Status | Type | Division | Author | Created |
-| :---: | ----- | --- | --- | --- | --- | ----- |
+| :---: | --- | --- | --- | --- | --- | --- |
 | 1 | DPS Process and Guidelines | Active | Briefing | External | Anon <anon@dero.io> | 2019-02-27 |
 
 The purpose for DPS is to provide improvements to existing work, add new features, and gather input from technical members of the community. Proposals also act as the official record for decisions regarding current and future projects.
 
-There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. All proposals are separated between **internal** and **external** divisions.  Internal proposals are fulfilled by the core development team, while external proposals are fulfilled by community developers.
+There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. All proposals are separated between **internal** and **external** divisions.  Internal proposals are fulfilled by the core development team, while external proposals are fulfilled by community developers:
 
 **Internal DPS Types**
-* **Core** — Improvements that may affect many current features, or may result in a hard fork.
+* **Core** — Improvements that may affect many current features or may result in a hard fork.
 
 **External DPS Types**
 * **Interface** — API or RPC client interaction improvements.
