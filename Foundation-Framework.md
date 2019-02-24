@@ -26,9 +26,9 @@ There are several types of proposals (listed below) that directly influence the 
 * **Core** — Improvements that may affect many current features or may result in a hard fork.
 
 **External DPS Types**
-* **Interface** — API or RPC client interaction improvements.
-* **DAP** — Application-level improvements that may alter standards regarding smart contracts, DVM, supported languages or libraries. 
-* **Briefing** — Informational proposals that do not include work requests.
+* **Interface**   — API or RPC client interaction improvements.
+* **Application** — Application-level improvements that may alter standards regarding smart contracts, DVM, supported languages or libraries. 
+* **Briefing**    — Informational proposals that do not include work requests.
 
 Only one enhancement should be included in each proposal that is submitted. Each proposal will have a status indicator: **pending**, **review**, **approved**, **rejected**, **retired**, or **active**.
 
