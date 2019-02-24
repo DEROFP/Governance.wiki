@@ -66,6 +66,7 @@ Working groups contributing toward a focused goal of advancing DERO technology w
 * **Adoption**
 * **Quantum-proofing**
 * **Business Development**
+* **Research**
 
 # Communication
 
