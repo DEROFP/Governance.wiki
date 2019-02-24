@@ -1,6 +1,6 @@
 | DPS | Title | Status | Type | Division | Author | Created |
 | :---: | --- | --- | --- | --- | --- | --- |
-| 1 | [DPS Process and Guidelines](https://github.com/DEROFP/Governance/wiki/DPS-1) | Active | Briefing | External | Anon <anon@dero.io> | 2019-02-27 |
+| 1 | [DPS Process and Guidelines](https://github.com/DEROFP/Governance/wiki/DPS-1) | Active | Briefing | External | Anon (@DEROFP) | 2019-02-27 |
 
 # Decentralized Proposal Standard
 
