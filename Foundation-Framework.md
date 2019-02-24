@@ -42,7 +42,7 @@ Each proposal will have a status indicator:
 * **Development** — The proposal is under development.
 * **Active** — The proposal has been implemented.
 * **Audit** — The proposal is currently being audited.
-* **Inactive** — The proposal is no longer active.
+* **Revoked** — The proposal is no longer active.
 
 ### DPS Requirements and Criteria
 
