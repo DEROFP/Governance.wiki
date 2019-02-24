@@ -18,7 +18,7 @@ The Decentralized Proposal Standard (**DPS**) provides framework for advancing t
 | :---: | --- | --- | --- | --- | --- | --- |
 | 1 | DPS Process and Guidelines | Active | Briefing | External | Anon <anon@dero.io> | 2019-02-27 |
 
-The purpose of implementing the DPS is to propose improvements to existing work, add new features, disseminate information, and gather input from technical members of the community. Proposals also act as the official record for decisions regarding current and future projects.
+The purpose of implementing the DPS is to create a standard and platform for anyone to propose improvements to existing work, add new features, disseminate information, and gather input from technical members of the community. Proposals also act as the official record of decisions regarding current and future projects.
 
 There are several types of proposals (listed below) that directly influence the working groups that will be developing on the DERO platform. All proposals are separated between **internal** and **external** divisions.  Internal proposals are fulfilled by the core development team, while external proposals are fulfilled by community developers:
 
