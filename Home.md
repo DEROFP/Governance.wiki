@@ -1,1 +1,2 @@
-Welcome to the Governance wiki!
+# Index
+
