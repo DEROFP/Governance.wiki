@@ -2,7 +2,7 @@
 | :---: | --- | --- | --- | --- | --- | --- |
 | 1 | [DPS Process and Guidelines](https://github.com/DEROFP/Governance/wiki/DPS-1) | Active | Briefing | External | Anon (@DEROFP) | 2019-02-27 |
 
-# Decentralized Proposal Standard
+# DPS Process and Guidelines
 
 The Decentralized Proposal Standard (**DPS**) provides framework for advancing the Foundation's technological development by creating a standard and platform for anyone to propose improvements to existing work, add new features, disseminate information, and gather input from technical members of the community. Proposals also act as the official record for decisions regarding current and future projects.
 
