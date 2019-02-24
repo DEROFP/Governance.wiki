@@ -1,1 +1,1 @@
-# DPS Purpose and Guidelines
+# DPS Process and Guidelines
