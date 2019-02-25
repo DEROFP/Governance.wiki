@@ -28,6 +28,8 @@ Each proposal will have a status indicator:
 * **Development** — The proposal is under development.
 * **Active** — The proposal has been implemented.
 * **Superseded** — Another proposal has been implemented that improved upon or replaced this proposal.
+* **Audit** — The proposal is being audited.
+* **Revoked** — As a result of an audit, the proposal is either no longer constitutional, or no longer provides a net improvement.
 
 ### DPS Requirements and Criteria
 
